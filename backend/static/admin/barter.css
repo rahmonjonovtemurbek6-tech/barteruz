@@ -1,0 +1,27 @@
+:root,html[data-theme="light"],html[data-theme="dark"],html[data-theme="auto"]{
+--primary:#150d2b;--secondary:#6d28ff;--accent:#a855f7;--primary-fg:#f1ecff;
+--body-fg:#f1ecff;--body-bg:#0b0618;--body-quiet-color:#9c8fc4;--body-loud-color:#fff;
+--header-color:#f1ecff;--header-branding-color:#f1ecff;--header-bg:#150d2b;--header-link-color:#f1ecff;
+--breadcrumbs-fg:#9c8fc4;--breadcrumbs-link-fg:#c9b8ff;--breadcrumbs-bg:#1b1038;
+--link-fg:#c9b8ff;--link-hover-color:#fff;--link-selected-fg:#a855f7;
+--hairline-color:#2a1b52;--border-color:#2a1b52;--error-fg:#f87171;
+--message-success-bg:#14532d;--message-warning-bg:#713f12;--message-error-bg:#7f1d1d;
+--darkened-bg:#150d2b;--selected-bg:#24144d;--selected-row:#24144d;
+--button-fg:#fff;--button-bg:#6d28ff;--button-hover-bg:#8b5cf6;
+--default-button-bg:#6d28ff;--default-button-hover-bg:#8b5cf6;
+--close-button-bg:#3b2a6b;--close-button-hover-bg:#4c3a85;
+--delete-button-bg:#b91c1c;--delete-button-hover-bg:#dc2626;
+--object-tools-fg:#fff;--object-tools-bg:#3b2a6b;--object-tools-hover-bg:#6d28ff;color-scheme:dark}
+body{background:radial-gradient(ellipse at 20% 0,#241052,#0b0618 55%) fixed;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#header{border-bottom:1px solid var(--hairline-color)}
+#site-name a,#site-name b{color:var(--accent)!important;font-weight:700}.site-back{margin-left:16px;color:var(--link-fg)}
+.module,.inline-group .module,#changelist-filter,fieldset.module{background:#150d2b;border:1px solid var(--border-color);border-radius:14px;overflow:hidden}
+.module h2,.module caption,.inline-group h2{background:#1b1038;color:#fff;font-weight:600}
+input,select,textarea,.vTextField{background:#0f0822!important;color:#f1ecff!important;border:1px solid var(--border-color)!important;border-radius:10px;padding:8px 10px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent)}
+input[type=submit],.button,a.button{border-radius:10px;font-weight:600}
+#changelist table thead th{background:#1b1038}tr:nth-child(even) td,tr:nth-child(even) th{background:#120a26}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 24px}
+.stat{background:linear-gradient(160deg,#241052,#150d2b);border:1px solid var(--border-color);border-radius:14px;padding:16px}
+.stat small{color:var(--body-quiet-color);display:block}.stat b{font-size:30px;color:var(--accent)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}

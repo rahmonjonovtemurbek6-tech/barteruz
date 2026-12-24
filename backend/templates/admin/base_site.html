@@ -1,0 +1,4 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}<style>{% include "admin/barter.css" %}</style>{% endblock %}
+{% block branding %}<h1 id="site-name"><a href="{% url 'admin:index' %}">♻ Barter<b>Uz</b> Admin</a></h1>{% endblock %}
+{% block nav-global %}<a class="site-back" href="/">Saytga qaytish</a>{% endblock %}
